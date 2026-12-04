@@ -1,4 +1,4 @@
-# Ray's 18-Day Academic Journey during the winter festival before Chinese New Year 2027(2027.01.18 - 02.04)
+# Ray's 18-Day Academic Journey during the winter vacation before Chinese New Year 2027(2027.01.18 - 02.04)
 
 > https://github.com/D2023091001000325/ray-20270118-20270204/blob/main/18-Day%20Academic%20Journey.jpg
 > ⚠️ **Clarification**: The poster above features the theme "十八立宏志" (Setting Grand Goals at 18). 
